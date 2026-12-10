@@ -1,0 +1,29 @@
+{
+ "id": "./",
+ "name": "Handy Nhận Hàng 1016",
+ "short_name": "Handy 1016",
+ "start_url": "../",
+ "scope": "../",
+ "display": "standalone",
+ "background_color": "#f2f5fb",
+ "theme_color": "#0039a6",
+ "lang": "vi",
+ "icons": [
+  {
+   "src": "handy-icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "handy-icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "handy-icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
